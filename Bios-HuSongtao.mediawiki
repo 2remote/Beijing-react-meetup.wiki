@@ -1,0 +1,15 @@
+= Hu Songtao =
+
+9 years for English teaching, 4 years Full stack developer, now is a python/django dev and learning React at UdaCity(4A01).
+
+== Dreams ==
+* Publish some comic books about Tech learning(React, Deep Learning...)
+* To be come UdaCity Mentor and Reviewer(as an Remoter)
+
+== Doing ==
+* Learn Drawing with <<Drawing on the right side of the brain>>
+* Re-learn Deep Learning course
+
+== Want to contribute ==
+* Drawing illustration picture for meet up
+* Organizing meet up on/off line
