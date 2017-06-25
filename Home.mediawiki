@@ -8,5 +8,7 @@ This project will focus on organizing and collecting ideas, sharing about React 
 
 == Members ==
 * [[Bios/HuSongtao | Hu Songtao]] 
+* Feel free to add yourself here, if you want to make a contribution.
+
 == Others ==
 Feel free to comment and contribute.
