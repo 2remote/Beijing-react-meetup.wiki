@@ -7,7 +7,7 @@ This project will focus on organizing and collecting ideas, sharing about React 
 * Inspiring each other 
 
 == Events ==
-* [[Events/20170625| Review about Meetup on Starbucks at Chaowai Soho]]
+* [[Events/20170625| Review about Meetup on Starbucks at Chaowai Soho 25. Jun 2017]]
 == Members ==
 * [[Bios/HuSongtao | Hu Songtao]] 9 years for English teaching, 4 years Full stack developer, now is a python/django dev and learning React at UdaCity(4A01).
 * Feel free to add yourself here, if you want to make a contribution.
