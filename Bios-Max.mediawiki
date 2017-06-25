@@ -13,4 +13,4 @@ One year of full-stack JavaScript developer, now learning React at Udacity (4A01
 
 == Want to contribute ==
 * Review meetup
-* Help others to solve technical problems.
+* Help others to solve technical problems
